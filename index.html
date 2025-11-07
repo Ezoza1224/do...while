@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let i = 1;
+              do {
+              console.log(i);
+              i++;
+          } while (i <= 5);
+
+        //   let a = 2;
+        //   do {
+        //       console.log(a);
+        //       i += 2;
+        //   } while (a <= 10);
+
+          let c = 1;
+          do {
+              console.log(c);
+             i += 2;
+         } while (i <= 9);
+
+          let b = 5;
+          do {
+             console.log(b);
+             i--;
+         } while (i >= 1);
+
+         let d = 1;
+         let sum = 0;
+         do {
+             sum += d;
+             d++;
+         } while (d <= 5);
+         console.log("Yig'indi:",sum);
+        
+         let parol;
+         do {
+             parol = prompt("Parolni kiriting:");
+         } while (parol !== "1234");
+         alert("To'g'ri parol!");
+
+         let f = 1;
+         do {
+             console.log(f * f);
+             f++;
+         } while (f <= 10);
+
+         let name;
+         do {
+            name = prompt("Ismingizni kiriting:");
+         } while (name === "");
+         alert("Salom," + name + "!");
+
+         let  e = 10;
+         do {
+             console.log(e);
+             e += 10;
+         } while (e <= 100);
+
+         let num;
+         do {
+             num = Number(prompt("Musbat son kiriting:"));
+         } while (num <= 0);
+         alert("Rahmat!")
+
+         let secret = 5;
+         let guess;
+         do {
+             guess = Number(prompt("1 dan 10 gacha sonni topish:"));
+         } while (guess !== secret);
+         alert("To'g'ri topdingiz!")
+
+         let text = "E'zoza";
+         let h = 0;
+         do {
+             console.log(text[h]);
+             h++
+         } while (h < text.length);
+
+         let g = 3;
+         do {
+             console.log(g);
+             g += 3;
+         } while (g <= 30);
+
+         let m = 1;
+         let mult = 1;
+         do {
+             mult *= m;
+            m++;
+         } while (m <= 10);
+         console.log("Ko'paytma:",mult);
+        
+
+        let javob;
+        do {
+            javob = prompt("Darsni tushundingizmi? (ha/yo'q)");
+        }while (javob !== "ha");
+        alert("Ajoyib!")
+    </script>
+</body>
+</html>
